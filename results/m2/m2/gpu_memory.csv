@@ -1,0 +1,7 @@
+gpu,name,total_mib,used_mib,free_mib,stage
+0,Tesla T4,15360,0,14912,before model load
+1,Tesla T4,15360,0,14912,before model load
+0,Tesla T4,15360,3107,11805,HF ready
+1,Tesla T4,15360,0,14912,HF ready
+0,Tesla T4,15360,13407,1505,vLLM ready
+1,Tesla T4,15360,0,14912,vLLM ready

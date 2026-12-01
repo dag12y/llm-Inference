@@ -1,0 +1,5 @@
+(EngineCore pid=1382) INFO 12-01 13:03:53 [cuda.py:549] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=1382) INFO 12-01 13:03:58 [model_runner.py:441] Model loading took 2.98 GiB memory and 5.953509 seconds
+(EngineCore pid=1382) INFO 12-01 13:04:28 [gpu_worker.py:795] Available KV cache memory: 10.92 GiB
+(EngineCore pid=1382) INFO 12-01 13:04:54 [gpu_worker.py:1175] Free memory on device (14.41/14.56 GiB) on startup. Desired GPU memory utilization is (1.0, 14.56 GiB). Actual usage is 3.23 GiB for consumed memory (weights + non-torch), 0.41 GiB for peak activation, and 0.41 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=11122951680` (10.36 GiB) to fit into requested memory, or `--kv-cache-memory=10962650624` (10.21 GiB) to fully utilize gpu memory. Current kv cache memory in use is 10.92 GiB.
+(EngineCore pid=1382) INFO 12-01 13:04:55 [kv_cache_utils.py:1168] GPU KV cache size: 348,160 tokens, Maximum concurrency for 32,768 tokens per request: 10.62x

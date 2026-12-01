@@ -1,0 +1,5 @@
+{
+  "kv_capacity_tokens": 348160,
+  "available_kv_gib": 10.92,
+  "attention_backend": "TRITON_ATTN"
+}

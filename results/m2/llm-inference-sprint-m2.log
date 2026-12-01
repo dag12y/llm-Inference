@@ -1,0 +1,140 @@
+[{"stream_name":"stderr","time":7.816273241,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.816317959,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.816324319,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.816328478,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.396336104,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.396381168,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.396388431,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.396392109,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":268.568517769,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":268.568551935,"data":"ydata-profiling 4.18.4 requires numba\u003c0.63,\u003e=0.60, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.568559056,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.568563943,"data":"numba-cuda 0.28.2 requires cuda-core\u003c1.0.0,\u003e=0.5.1, but you have cuda-core 1.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.568568448,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.568572844,"data":"cuml-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.568577393,"data":"cudf-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.568587544,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.568590936,"data":"google-adk 2.7.1 requires opentelemetry-api\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-api 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.56859395,"data":"google-adk 2.7.1 requires opentelemetry-sdk\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-sdk 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779580296,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":268.779613082,"data":"ydata-profiling 4.18.4 requires numba\u003c0.63,\u003e=0.60, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779618347,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779621984,"data":"numba-cuda 0.28.2 requires cuda-core\u003c1.0.0,\u003e=0.5.1, but you have cuda-core 1.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779626163,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779645986,"data":"cuml-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779662588,"data":"cudf-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779667428,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779671369,"data":"google-adk 2.7.1 requires opentelemetry-api\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-api 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.77967527,"data":"google-adk 2.7.1 requires opentelemetry-sdk\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-sdk 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779679222,"data":"\n"}
+,{"stream_name":"stderr","time":268.779682677,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":268.779686576,"data":"ydata-profiling 4.18.4 requires numba\u003c0.63,\u003e=0.60, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779692248,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779699603,"data":"numba-cuda 0.28.2 requires cuda-core\u003c1.0.0,\u003e=0.5.1, but you have cuda-core 1.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779702246,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779704866,"data":"cuml-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779707466,"data":"cudf-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779709976,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779713656,"data":"google-adk 2.7.1 requires opentelemetry-api\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-api 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":268.779716254,"data":"google-adk 2.7.1 requires opentelemetry-sdk\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-sdk 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":269.242191224,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":269.24222022,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":269.242225021,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":269.252778202,"data":"vLLM 0.34.0\n"}
+,{"stream_name":"stdout","time":269.252801825,"data":"index, name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":269.252807779,"data":"0, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":269.252812723,"data":"1, Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":269.272652459,"data":"Writing baseline_server.py\n"}
+,{"stream_name":"stdout","time":269.289341654,"data":"Writing bench.py\n"}
+,{"stream_name":"stderr","time":291.83911680799997,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":291.839145227,"data":"\n"}
+,{"stream_name":"stderr","time":291.839149824,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":293.061729706,"data":"data: /kaggle/input/competitions/llm-inference-sprint-2026\n"}
+,{"stream_name":"stdout","time":293.061762727,"data":"300 requests | shared system prompt: 1436 tokens | user turn: median 15, max 561 tokens | max_tokens total: 57152 | test questions: 200\n"}
+,{"stream_name":"stdout","time":328.386783522,"data":"server ready in 35s: Qwen/Qwen2.5-1.5B-Instruct\n"}
+,{"stream_name":"stdout","time":986.267535739,"data":"Official HF reference: 30.6 output tok/s. Dev accuracy 0.48; floor 0.44.\n"}
+,{"stream_name":"stdout","time":986.29001994,"data":"Writing profile_baseline.py\n"}
+,{"stream_name":"stderr","time":996.166824381,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":996.369662629,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":996.369690345,"data":"\n"}
+,{"stream_name":"stderr","time":996.369694261,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":997.251132702,"data":"\rLoading weights:   0%|          | 0/338 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 0/338 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":997.785500998,"data":"\rLoading weights:   0%|          | 0/338 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/338 [00:00\u003c03:00,  1.87it/s]\rLoading weights:  37%|███▋      | 124/338 [00:00\u003c00:00, 257.64it/s]\rLoading weights:   0%|          | 1/338 [00:00\u003c03:00,  1.87it/s]\rLoading weights:  37%|███▋      | 124/338 [00:00\u003c00:00, 257.64it/s]\n"}
+,{"stream_name":"stderr","time":998.079771338,"data":"\rLoading weights:   0%|          | 1/338 [00:00\u003c03:00,  1.87it/s]\rLoading weights:  37%|███▋      | 124/338 [00:00\u003c00:00, 257.64it/s]\rLoading weights:  57%|█████▋    | 193/338 [00:00\u003c00:00, 293.68it/s]\rLoading weights:  73%|███████▎  | 247/338 [00:01\u003c00:00, 289.77it/s]\rLoading weights:  57%|█████▋    | 193/338 [00:00\u003c00:00, 293.68it/s]\rLoading weights:  73%|███████▎  | 247/338 [00:01\u003c00:00, 289.77it/s]\n"}
+,{"stream_name":"stderr","time":998.312627653,"data":"\rLoading weights:  57%|█████▋    | 193/338 [00:00\u003c00:00, 293.68it/s]\rLoading weights:  73%|███████▎  | 247/338 [00:01\u003c00:00, 289.77it/s]\rLoading weights:  86%|████████▌ | 291/338 [00:01\u003c00:00, 306.92it/s]\rLoading weights:  98%|█████████▊| 332/338 [00:01\u003c00:00, 315.70it/s]\rLoading weights: 100%|██████████| 338/338 [00:01\u003c00:00, 266.07it/s]\n"}
+,{"stream_name":"stderr","time":998.392343363,"data":"\rLoading weights:  86%|████████▌ | 291/338 [00:01\u003c00:00, 306.92it/s]\rLoading weights:  98%|█████████▊| 332/338 [00:01\u003c00:00, 315.70it/s]\rLoading weights: 100%|██████████| 338/338 [00:01\u003c00:00, 266.07it/s]\n"}
+,{"stream_name":"stderr","time":998.392398631,"data":"\n"}
+,{"stream_name":"stderr","time":998.392407651,"data":"\rLoading weights:  86%|████████▌ | 291/338 [00:01\u003c00:00, 306.92it/s]\rLoading weights:  98%|█████████▊| 332/338 [00:01\u003c00:00, 315.70it/s]\rLoading weights: 100%|██████████| 338/338 [00:01\u003c00:00, 266.07it/s]\n"}
+,{"stream_name":"stderr","time":999.958894242,"data":"USDT:2026-12-01 13:02:52 1290:1290 SyncActivityProfilerHandler.cpp:39] profiler_start\n"}
+,{"stream_name":"stderr","time":1000.161272383,"data":"USDT:2026-12-01 13:02:52 1290:1290 SyncActivityProfilerHandler.cpp:39] profiler_start\n"}
+,{"stream_name":"stderr","time":1000.161318116,"data":"\n"}
+,{"stream_name":"stderr","time":1000.161323708,"data":"USDT:2026-12-01 13:02:52 1290:1290 SyncActivityProfilerHandler.cpp:39] profiler_start\n"}
+,{"stream_name":"stderr","time":1000.249575542,"data":"USDT:2026-12-01 13:02:53 1290:1290 SyncActivityProfilerHandler.cpp:46] profiler_stop\n"}
+,{"stream_name":"stderr","time":1000.451654572,"data":"USDT:2026-12-01 13:02:53 1290:1290 SyncActivityProfilerHandler.cpp:46] profiler_stop\n"}
+,{"stream_name":"stderr","time":1000.451684665,"data":"\n"}
+,{"stream_name":"stderr","time":1000.451689137,"data":"USDT:2026-12-01 13:02:53 1290:1290 SyncActivityProfilerHandler.cpp:46] profiler_stop\n"}
+,{"stream_name":"stdout","time":1002.235724139,"data":"-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n"}
+,{"stream_name":"stdout","time":1002.235749818,"data":"                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  \n"}
+,{"stream_name":"stdout","time":1002.235779104,"data":"-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n"}
+,{"stream_name":"stdout","time":1002.235784853,"data":"                                  hf_batch1_decode_step         0.00%       0.000us         0.00%       0.000us       0.000us     198.818ms       280.69%     198.818ms      49.704ms             4  \n"}
+,{"stream_name":"stdout","time":1002.235789101,"data":"                                               aten::mm         4.38%      11.783ms         5.93%      15.974ms      35.340us      50.197ms        70.87%      50.197ms     111.055us           452  \n"}
+,{"stream_name":"stdout","time":1002.235934586,"data":"void gemv2T_kernel_val\u003cint, int, __half, __half, __h...         0.00%       0.000us         0.00%       0.000us       0.000us      28.839ms        40.71%      28.839ms      85.829us           336  \n"}
+,{"stream_name":"stdout","time":1002.235943441,"data":"std::enable_if\u003c!(false), void\u003e::type internal::gemvx...         0.00%       0.000us         0.00%       0.000us       0.000us      13.711ms        19.36%      13.711ms      40.806us           336  \n"}
+,{"stream_name":"stdout","time":1002.235948413,"data":"std::enable_if\u003ctrue, void\u003e::type internal::gemvx::ke...         0.00%       0.000us         0.00%       0.000us       0.000us       8.960ms        12.65%       8.960ms       2.240ms             4  \n"}
+,{"stream_name":"stdout","time":1002.235953121,"data":"                     aten::_efficient_attention_forward         0.68%       1.819ms         3.52%       9.479ms      84.636us       8.217ms        11.60%       8.473ms      75.652us           112  \n"}
+,{"stream_name":"stdout","time":1002.235957669,"data":"fmha_cutlassF_f16_aligned_32x128_rf_sm75(PyTorchMemE...         0.00%       0.000us         0.00%       0.000us       0.000us       8.217ms        11.60%       8.217ms      73.367us           112  \n"}
+,{"stream_name":"stdout","time":1002.235961606,"data":"                                            aten::addmm         3.24%       8.716ms         8.20%      22.074ms      65.698us       3.854ms         5.44%       3.854ms      11.471us           336  \n"}
+,{"stream_name":"stdout","time":1002.235965419,"data":"void gemv2T_kernel_val\u003cint, int, __half, __half, __h...         0.00%       0.000us         0.00%       0.000us       0.000us       2.541ms         3.59%       2.541ms      22.689us           112  \n"}
+,{"stream_name":"stdout","time":1002.235969256,"data":"                                              aten::mul         4.21%      11.325ms         6.75%      18.178ms      17.682us       2.086ms         2.94%       2.086ms       2.029us          1028  \n"}
+,{"stream_name":"stdout","time":1002.235990308,"data":"                                              aten::cat         2.10%       5.659ms         3.33%       8.961ms      19.826us       1.704ms         2.41%       1.704ms       3.769us           452  \n"}
+,{"stream_name":"stdout","time":1002.235994205,"data":"void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       1.088ms         1.54%       1.088ms       4.855us           224  \n"}
+,{"stream_name":"stdout","time":1002.235997179,"data":"                                              aten::add         2.83%       7.628ms         4.55%      12.256ms      18.023us       1.011ms         1.43%       1.011ms       1.487us           680  \n"}
+,{"stream_name":"stdout","time":1002.235999731,"data":"                                            aten::copy_         1.49%       4.004ms         2.86%       7.688ms      16.428us       1.009ms         1.42%       1.009ms       2.156us           468  \n"}
+,{"stream_name":"stdout","time":1002.236002144,"data":"                                             aten::mean         1.37%       3.692ms         1.98%       5.325ms      23.355us       1.005ms         1.42%       1.005ms       4.408us           228  \n"}
+,{"stream_name":"stdout","time":1002.236004551,"data":"-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n"}
+,{"stream_name":"stdout","time":1002.236006986,"data":"Self CPU time total: 269.166ms\n"}
+,{"stream_name":"stdout","time":1002.236009449,"data":"Self CUDA time total: 70.831ms\n"}
+,{"stream_name":"stdout","time":1002.236011609,"data":"\n"}
+,{"stream_name":"stdout","time":1002.438196651,"data":"-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n"}
+,{"stream_name":"stdout","time":1002.438229449,"data":"                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  \n"}
+,{"stream_name":"stdout","time":1002.438234253,"data":"-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n"}
+,{"stream_name":"stdout","time":1002.438238214,"data":"                                  hf_batch1_decode_step         0.00%       0.000us         0.00%       0.000us       0.000us     198.818ms       280.69%     198.818ms      49.704ms             4  \n"}
+,{"stream_name":"stdout","time":1002.438242797,"data":"                                               aten::mm         4.38%      11.783ms         5.93%      15.974ms      35.340us      50.197ms        70.87%      50.197ms     111.055us           452  \n"}
+,{"stream_name":"stdout","time":1002.438246968,"data":"void gemv2T_kernel_val\u003cint, int, __half, __half, __h...         0.00%       0.000us         0.00%       0.000us       0.000us      28.839ms        40.71%      28.839ms      85.829us           336  \n"}
+,{"stream_name":"stdout","time":1002.438251511,"data":"std::enable_if\u003c!(false), void\u003e::type internal::gemvx...         0.00%       0.000us         0.00%       0.000us       0.000us      13.711ms        19.36%      13.711ms      40.806us           336  \n"}
+,{"stream_name":"stdout","time":1002.438255424,"data":"std::enable_if\u003ctrue, void\u003e::type internal::gemvx::ke...         0.00%       0.000us         0.00%       0.000us       0.000us       8.960ms        12.65%       8.960ms       2.240ms             4  \n"}
+,{"stream_name":"stdout","time":1002.438274403,"data":"                     aten::_efficient_attention_forward         0.68%       1.819ms         3.52%       9.479ms      84.636us       8.217ms        11.60%       8.473ms      75.652us           112  \n"}
+,{"stream_name":"stdout","time":1002.438278473,"data":"fmha_cutlassF_f16_aligned_32x128_rf_sm75(PyTorchMemE...         0.00%       0.000us         0.00%       0.000us       0.000us       8.217ms        11.60%       8.217ms      73.367us           112  \n"}
+,{"stream_name":"stdout","time":1002.438283319,"data":"                                            aten::addmm         3.24%       8.716ms         8.20%      22.074ms      65.698us       3.854ms         5.44%       3.854ms      11.471us           336  \n"}
+,{"stream_name":"stdout","time":1002.438287181,"data":"void gemv2T_kernel_val\u003cint, int, __half, __half, __h...         0.00%       0.000us         0.00%       0.000us       0.000us       2.541ms         3.59%       2.541ms      22.689us           112  \n"}
+,{"stream_name":"stdout","time":1002.438295506,"data":"                                              aten::mul         4.21%      11.325ms         6.75%      18.178ms      17.682us       2.086ms         2.94%       2.086ms       2.029us          1028  \n"}
+,{"stream_name":"stdout","time":1002.438298907,"data":"                                              aten::cat         2.10%       5.659ms         3.33%       8.961ms      19.826us       1.704ms         2.41%       1.704ms       3.769us           452  \n"}
+,{"stream_name":"stdout","time":1002.438301411,"data":"void at::native::(anonymous namespace)::CatArrayBatc...         0.00%       0.000us         0.00%       0.000us       0.000us       1.088ms         1.54%       1.088ms       4.855us           224  \n"}
+,{"stream_name":"stdout","time":1002.438303893,"data":"                                              aten::add         2.83%       7.628ms         4.55%      12.256ms      18.023us       1.011ms         1.43%       1.011ms       1.487us           680  \n"}
+,{"stream_name":"stdout","time":1002.438306364,"data":"                                            aten::copy_         1.49%       4.004ms         2.86%       7.688ms      16.428us       1.009ms         1.42%       1.009ms       2.156us           468  \n"}
+,{"stream_name":"stdout","time":1002.438308821,"data":"                                             aten::mean         1.37%       3.692ms         1.98%       5.325ms      23.355us       1.005ms         1.42%       1.005ms       4.408us           228  \n"}
+,{"stream_name":"stdout","time":1002.438311462,"data":"-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n"}
+,{"stream_name":"stdout","time":1002.438313948,"data":"Self CPU time total: 269.166ms\n"}
+,{"stream_name":"stdout","time":1002.438316188,"data":"Self CUDA time total: 70.831ms\n"}
+,{"stream_name":"stdout","time":1002.438318381,"data":"\n"}
+,{"stream_name":"stdout","time":1005.590567261,"data":"HF batch-1 profile: {'request_id': 'req-000', 'prompt_tokens': 1464, 'prefill_ms': [242.70999145507812, 242.26278686523438, 243.05162048339844], 'kv_bytes_per_token': 28672.0, 'weight_bytes': 3087428608, 'attention_implementation': 'sdpa', 'gpu_name': 'Tesla T4'}\n"}
+,{"stream_name":"stdout","time":1125.692404235,"data":"server ready in 120s: Qwen/Qwen2.5-1.5B-Instruct\n"}
+,{"stream_name":"stdout","time":1366.009528126,"data":"Full server log: server_vllm_default.log\n"}
+,{"stream_name":"stdout","time":1366.009569104,"data":"(EngineCore pid=1382) INFO 12-01 13:03:53 [cuda.py:549] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].\n"}
+,{"stream_name":"stdout","time":1366.009613098,"data":"(EngineCore pid=1382) INFO 12-01 13:03:58 [model_runner.py:441] Model loading took 2.98 GiB memory and 5.953509 seconds\n"}
+,{"stream_name":"stdout","time":1366.009618436,"data":"(EngineCore pid=1382) INFO 12-01 13:04:28 [gpu_worker.py:795] Available KV cache memory: 10.92 GiB\n"}
+,{"stream_name":"stdout","time":1366.009623629,"data":"(EngineCore pid=1382) INFO 12-01 13:04:54 [gpu_worker.py:1175] Free memory on device (14.41/14.56 GiB) on startup. Desired GPU memory utilization is (1.0, 14.56 GiB). Actual usage is 3.23 GiB for consumed memory (weights + non-torch), 0.41 GiB for peak activation, and 0.41 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=11122951680` (10.36 GiB) to fit into requested memory, or `--kv-cache-memory=10962650624` (10.21 GiB) to fully utilize gpu memory. Current kv cache memory in use is 10.92 GiB.\n"}
+,{"stream_name":"stdout","time":1366.009638638,"data":"(EngineCore pid=1382) INFO 12-01 13:04:55 [kv_cache_utils.py:1168] GPU KV cache size: 348,160 tokens, Maximum concurrency for 32,768 tokens per request: 10.62x\n"}
+,{"stream_name":"stdout","time":1449.777187957,"data":"server ready in 83s: Qwen/Qwen2.5-1.5B-Instruct\n"}
+,{"stream_name":"stdout","time":1590.240071995,"data":"SUBMISSION METRICS tok_s=364.2 ttft_p99_s=2.244 tpot_p50_ms=77.8 peak_vram_mib=13577\n"}
+,{"stream_name":"stdout","time":1590.240119972,"data":"Estimated score: 0.00 (TTFT check only; accuracy is checked on the leaderboard)\n"}
+,{"stream_name":"stdout","time":1590.240125792,"data":"Command: vllm serve Qwen/Qwen2.5-1.5B-Instruct --port 8000 --dtype half\n"}
+,{"stream_name":"stderr","time":1594.463758864,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1594.463792565,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1594.608466149,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1594.608519366,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1595.572198127,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1595.674572858,"data":"[NbConvertApp] Writing 178494 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1598.553822403,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1599.25646446,"data":"[NbConvertApp] Writing 526763 bytes to __results__.html\n"}
+]

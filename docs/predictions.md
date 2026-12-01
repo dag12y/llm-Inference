@@ -29,11 +29,13 @@ Each estimate covers one T4 holding one unsharded FP16 replica. GB and GB/s use 
 
 | Quantity | Prediction | Measured |
 | --- | --- | --- |
-| FP16 weight memory per GPU | 3.08 GB | Pending |
-| FP16 KV bytes per resident token | 28,672 bytes | Pending |
-| KV capacity per GPU | ≈330,000 token slots | Pending |
-| Batch-1 decode | ≤104 tokens/s under the bandwidth model | Pending |
-| Uncached prefill | 178 ms at 1,500 tokens · 173 ms at 1,464 | Pending |
-| Roofline ridge and limiting resource | 203 FLOPs/byte · prefill compute · batch-1 decode memory | Pending |
+| FP16 weight memory per GPU | 3.08 GB | 3.08743 GB of HF parameter tensors (+0.24%) |
+| FP16 KV bytes per resident token | 28,672 bytes | 28,672 bytes in HF KV tensors (exact match) |
+| KV capacity per GPU | ≈330,000 token slots | 348,160 vLLM slots (+5.50%) |
+| Batch-1 decode | ≤104 tokens/s under the bandwidth model | Reciprocal median TPOT gave HF 35.70–35.73 and vLLM 59.62–59.81 tokens/s |
+| Uncached prefill | 178 ms at 1,500 tokens · 173 ms at 1,464 | HF median 242.710 ms at 1,464 tokens (+40.3%). The 1,500-token case was unmeasured. |
+| Roofline ridge and limiting resource | 203 FLOPs/byte · prefill compute · batch-1 decode memory | GEMV accounted for 76.3% of HF decode kernel time. Achieved arithmetic intensity and the prefill limiting resource remain unmeasured. |
+
+The M2 report gives the timing protocol, percentage comparisons, scope of the profiler evidence and links to the underlying files. [M2 evidence and M3 hypothesis](m3-scheduler-budget.md)
 
 For comparison, the engine's weight allocation and KV block count describe memory components. The harness reports peak **total** VRAM across GPUs in MiB. Its batch-1 `tpot_p50_ms` can be compared with 9.63 ms/token. Workload throughput includes prefill and concurrent requests, and TTFT includes queueing and serving overhead. An isolated prefill timing and a kernel profile would test the prefill and roofline predictions directly.

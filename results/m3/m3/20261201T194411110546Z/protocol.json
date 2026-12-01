@@ -1,0 +1,82 @@
+{
+  "hypothesis": "4096 may reduce admission or prefill steps in the first 32, at a possible TPOT cost.",
+  "order": [
+    [
+      "A",
+      1
+    ],
+    [
+      "B",
+      1
+    ],
+    [
+      "A",
+      2
+    ],
+    [
+      "B",
+      2
+    ],
+    [
+      "A",
+      3
+    ],
+    [
+      "B",
+      3
+    ]
+  ],
+  "commands": {
+    "A": [
+      "vllm",
+      "serve",
+      "Qwen/Qwen2.5-1.5B-Instruct",
+      "--port",
+      "8000",
+      "--dtype",
+      "half"
+    ],
+    "B": [
+      "vllm",
+      "serve",
+      "Qwen/Qwen2.5-1.5B-Instruct",
+      "--port",
+      "8000",
+      "--dtype",
+      "half",
+      "--max-num-batched-tokens",
+      "4096"
+    ]
+  },
+  "warmup": {
+    "workload_positions": [
+      0,
+      1
+    ],
+    "concurrency": 1
+  },
+  "timed_requests": 300,
+  "concurrency": 32,
+  "replays": 0,
+  "dev_questions": 50,
+  "gates": {
+    "p99_s_max": 1.5,
+    "errors_max": 0,
+    "dev_correct_min": 22,
+    "tok_s_min": 300
+  },
+  "preferred_tok_s_above": 364.2,
+  "visible_devices": "0",
+  "gpus": "index, name, memory.total [MiB], driver_version\n0, Tesla T4, 15360 MiB, 580.178.04\n1, Tesla T4, 15360 MiB, 580.178.04\n",
+  "versions": {
+    "vllm": "0.34.0",
+    "torch": "2.14.0",
+    "transformers": "5.20.2",
+    "httpx": "0.28.1"
+  },
+  "data_sha256": {
+    "workload.jsonl": "38a1539db26cdbb96ce969e6c7966b4baf3136ac94f1267eb7f96ebdd66ac0e9",
+    "dev.csv": "baea2677a341853cd7bcc9cfa5f5d2c546b37ec2b2e1a527751b862b8ec637a5"
+  },
+  "bench_sha256": "5facd15a8e6f616bb50fc820c75600488b84c990ab868b1581df806b185f0aca"
+}

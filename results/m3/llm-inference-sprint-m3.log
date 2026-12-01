@@ -1,0 +1,84 @@
+[{"stream_name":"stderr","time":8.128482778,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.128525968,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.128533579,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.128538326,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.75092474,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.75095091,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.750955674,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.750959616,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":1298.88570087,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":1298.885754154,"data":"ydata-profiling 4.18.4 requires numba\u003c0.63,\u003e=0.60, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1298.885779975,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1298.885786322,"data":"numba-cuda 0.28.2 requires cuda-core\u003c1.0.0,\u003e=0.5.1, but you have cuda-core 1.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1298.885792703,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1298.885799038,"data":"cuml-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1298.885805244,"data":"cudf-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1298.885811987,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1298.886142227,"data":"google-adk 2.7.1 requires opentelemetry-api\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-api 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1298.886153764,"data":"google-adk 2.7.1 requires opentelemetry-sdk\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-sdk 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092811522,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":1299.092837287,"data":"ydata-profiling 4.18.4 requires numba\u003c0.63,\u003e=0.60, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.09284427,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092850423,"data":"numba-cuda 0.28.2 requires cuda-core\u003c1.0.0,\u003e=0.5.1, but you have cuda-core 1.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092856228,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092861953,"data":"cuml-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092877968,"data":"cudf-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.09288332,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092887508,"data":"google-adk 2.7.1 requires opentelemetry-api\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-api 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092892083,"data":"google-adk 2.7.1 requires opentelemetry-sdk\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-sdk 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092896882,"data":"\n"}
+,{"stream_name":"stderr","time":1299.092901023,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":1299.092905373,"data":"ydata-profiling 4.18.4 requires numba\u003c0.63,\u003e=0.60, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092909918,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092914677,"data":"numba-cuda 0.28.2 requires cuda-core\u003c1.0.0,\u003e=0.5.1, but you have cuda-core 1.3.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092918938,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092923301,"data":"cuml-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092928087,"data":"cudf-cu13 26.6.0 requires numba\u003c0.65.0,\u003e=0.60.0, but you have numba 0.65.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092932733,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092937728,"data":"google-adk 2.7.1 requires opentelemetry-api\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-api 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":1299.092942508,"data":"google-adk 2.7.1 requires opentelemetry-sdk\u003c=1.42.1,\u003e=1.39, but you have opentelemetry-sdk 1.45.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":1299.52880539,"data":"Writing bench.py\n"}
+,{"stream_name":"stdout","time":1300.828661579,"data":"m3/20261201T194411110546Z\n"}
+,{"stream_name":"stdout","time":1300.828704093,"data":"index, name, memory.total [MiB], driver_version\n"}
+,{"stream_name":"stdout","time":1300.828710571,"data":"0, Tesla T4, 15360 MiB, 580.178.04\n"}
+,{"stream_name":"stdout","time":1300.828715483,"data":"1, Tesla T4, 15360 MiB, 580.178.04\n"}
+,{"stream_name":"stdout","time":1300.828719868,"data":"\n"}
+,{"stream_name":"stdout","time":1300.841612331,"data":"Writing m3_probe.py\n"}
+,{"stream_name":"stderr","time":1307.1837557,"data":"W1201 19:44:17.618000 68 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead\n"}
+,{"stream_name":"stderr","time":1307.184554215,"data":"W1201 19:44:17.618000 68 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead\n"}
+,{"stream_name":"stderr","time":1307.184666137,"data":"W1201 19:44:17.619000 68 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead\n"}
+,{"stream_name":"stderr","time":1307.386431266,"data":"W1201 19:44:17.618000 68 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead\n"}
+,{"stream_name":"stderr","time":1307.38649268,"data":"W1201 19:44:17.618000 68 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead\n"}
+,{"stream_name":"stderr","time":1307.386499714,"data":"W1201 19:44:17.619000 68 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead\n"}
+,{"stream_name":"stderr","time":1307.386505262,"data":"\n"}
+,{"stream_name":"stderr","time":1307.386509872,"data":"W1201 19:44:17.618000 68 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead\n"}
+,{"stream_name":"stderr","time":1307.386514857,"data":"W1201 19:44:17.618000 68 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead\n"}
+,{"stream_name":"stderr","time":1307.386520174,"data":"W1201 19:44:17.619000 68 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead\n"}
+,{"stream_name":"stdout","time":1396.951021433,"data":"Launching A1\n"}
+,{"stream_name":"stdout","time":1548.11990257,"data":"server ready in 151s: Qwen/Qwen2.5-1.5B-Instruct\n"}
+,{"stream_name":"stdout","time":1636.380809054,"data":"{'arm': 'A', 'pair': 1, 'phase': 'fresh', 'command': 'vllm serve Qwen/Qwen2.5-1.5B-Instruct --port 8000 --dtype half', 'status': 'complete', 'effective_token_budget': 2048, 'startup_s': 150.965114116, 'requests': 300, 'successes': 300, 'errors': 0, 'ttft_over_1_5s': 20, 'ttft_p50_s': 0.262923368499969, 'ttft_p99_s': 2.1923701111899616, 'tpot_p50_ms': 75.29931959677397, 'tpot_p99_ms': 115.11853472387173, 'ttft_max_s': 2.19288739600006, 'output_tokens': 23624, 'wall_s': 63.30675722199999, 'output_tok_s': 373.16711574969645, 'peak_vram_mib': 13577, 'prefix_hit_fraction': 0.931482689899649, 'dev_correct': 24, 'dev_accuracy': 0.48, 'passes_guards': False}\n"}
+,{"stream_name":"stdout","time":1636.381747706,"data":"Launching B1\n"}
+,{"stream_name":"stdout","time":1764.77494024,"data":"server ready in 128s: Qwen/Qwen2.5-1.5B-Instruct\n"}
+,{"stream_name":"stdout","time":1856.262651071,"data":"{'arm': 'B', 'pair': 1, 'phase': 'fresh', 'command': 'vllm serve Qwen/Qwen2.5-1.5B-Instruct --port 8000 --dtype half --max-num-batched-tokens 4096', 'status': 'complete', 'effective_token_budget': 4096, 'startup_s': 128.19061375, 'requests': 300, 'successes': 300, 'errors': 0, 'ttft_over_1_5s': 22, 'ttft_p50_s': 0.28681640150011845, 'ttft_p99_s': 2.3338835298600498, 'tpot_p50_ms': 79.70333261110594, 'tpot_p99_ms': 114.01118732942437, 'ttft_max_s': 2.3344947129999127, 'output_tokens': 23627, 'wall_s': 66.891500038, 'output_tok_s': 353.2137863043567, 'peak_vram_mib': 13403, 'prefix_hit_fraction': 0.931482689899649, 'dev_correct': 24, 'dev_accuracy': 0.48, 'passes_guards': False}\n"}
+,{"stream_name":"stdout","time":1856.264196316,"data":"Launching A2\n"}
+,{"stream_name":"stdout","time":1982.56318088,"data":"server ready in 126s: Qwen/Qwen2.5-1.5B-Instruct\n"}
+,{"stream_name":"stdout","time":2074.162031449,"data":"{'arm': 'A', 'pair': 2, 'phase': 'fresh', 'command': 'vllm serve Qwen/Qwen2.5-1.5B-Instruct --port 8000 --dtype half', 'status': 'complete', 'effective_token_budget': 2048, 'startup_s': 126.09611287799999, 'requests': 300, 'successes': 300, 'errors': 0, 'ttft_over_1_5s': 21, 'ttft_p50_s': 0.28049538649997885, 'ttft_p99_s': 1.9029493885498825, 'tpot_p50_ms': 80.7871532223823, 'tpot_p99_ms': 130.36729861709838, 'ttft_max_s': 2.367340398000124, 'output_tokens': 23638, 'wall_s': 66.94822262200023, 'output_tok_s': 353.07882829785814, 'peak_vram_mib': 13577, 'prefix_hit_fraction': 0.931482689899649, 'dev_correct': 24, 'dev_accuracy': 0.48, 'passes_guards': False}\n"}
+,{"stream_name":"stdout","time":2074.163399856,"data":"Launching B2\n"}
+,{"stream_name":"stdout","time":2204.550175191,"data":"server ready in 130s: Qwen/Qwen2.5-1.5B-Instruct\n"}
+,{"stream_name":"stdout","time":2296.034108497,"data":"{'arm': 'B', 'pair': 2, 'phase': 'fresh', 'command': 'vllm serve Qwen/Qwen2.5-1.5B-Instruct --port 8000 --dtype half --max-num-batched-tokens 4096', 'status': 'complete', 'effective_token_budget': 4096, 'startup_s': 130.186453367, 'requests': 300, 'successes': 300, 'errors': 0, 'ttft_over_1_5s': 18, 'ttft_p50_s': 0.2783647635001216, 'ttft_p99_s': 2.33337726414004, 'tpot_p50_ms': 79.91904906003852, 'tpot_p99_ms': 123.68865745352711, 'ttft_max_s': 2.333723600000212, 'output_tokens': 23621, 'wall_s': 66.87747659000024, 'output_tok_s': 353.1981349238272, 'peak_vram_mib': 13397, 'prefix_hit_fraction': 0.931482689899649, 'dev_correct': 24, 'dev_accuracy': 0.48, 'passes_guards': False}\n"}
+,{"stream_name":"stdout","time":2296.035144786,"data":"Launching A3\n"}
+,{"stream_name":"stdout","time":2422.381613878,"data":"server ready in 126s: Qwen/Qwen2.5-1.5B-Instruct\n"}
+,{"stream_name":"stdout","time":2513.392969829,"data":"{'arm': 'A', 'pair': 3, 'phase': 'fresh', 'command': 'vllm serve Qwen/Qwen2.5-1.5B-Instruct --port 8000 --dtype half', 'status': 'complete', 'effective_token_budget': 2048, 'startup_s': 126.14925386200002, 'requests': 300, 'successes': 300, 'errors': 0, 'ttft_over_1_5s': 14, 'ttft_p50_s': 0.28878472650012554, 'ttft_p99_s': 2.165553805319755, 'tpot_p50_ms': 80.56632894193099, 'tpot_p99_ms': 140.71136679557898, 'ttft_max_s': 2.3893066790001285, 'output_tokens': 23490, 'wall_s': 66.41654982399996, 'output_tok_s': 353.67690827432546, 'peak_vram_mib': 13577, 'prefix_hit_fraction': 0.931482689899649, 'dev_correct': 24, 'dev_accuracy': 0.48, 'passes_guards': False}\n"}
+,{"stream_name":"stdout","time":2513.394085253,"data":"Launching B3\n"}
+,{"stream_name":"stdout","time":2643.890262377,"data":"server ready in 130s: Qwen/Qwen2.5-1.5B-Instruct\n"}
+,{"stream_name":"stdout","time":2734.903670724,"data":"{'arm': 'B', 'pair': 3, 'phase': 'fresh', 'command': 'vllm serve Qwen/Qwen2.5-1.5B-Instruct --port 8000 --dtype half --max-num-batched-tokens 4096', 'status': 'complete', 'effective_token_budget': 4096, 'startup_s': 130.29185217799977, 'requests': 300, 'successes': 300, 'errors': 0, 'ttft_over_1_5s': 19, 'ttft_p50_s': 0.2727090359999238, 'ttft_p99_s': 2.3838569103597593, 'tpot_p50_ms': 79.69831991819099, 'tpot_p99_ms': 124.06748434740878, 'ttft_max_s': 2.384350387000268, 'output_tokens': 23579, 'wall_s': 66.43873939600007, 'output_tok_s': 354.89836523628514, 'peak_vram_mib': 13417, 'prefix_hit_fraction': 0.931482689899649, 'dev_correct': 23, 'dev_accuracy': 0.46, 'passes_guards': False}\n"}
+,{"stream_name":"stdout","time":2735.010876005,"data":"{'comparison_complete': True, 'all_B_pass_guards': False, 'all_B_above_364_2_tok_s': False, 'advance_B': False, 'opening_p99_lower_in_all_pairs': False}\n"}
+,{"stream_name":"stderr","time":2738.349926018,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2738.349984309,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2738.518086997,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2738.518147993,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2739.67175979,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2739.770950612,"data":"[NbConvertApp] Writing 77998 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2743.214031017,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2744.015223513,"data":"[NbConvertApp] Writing 441418 bytes to __results__.html\n"}
+]

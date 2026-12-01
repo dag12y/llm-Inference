@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "Qwen/Qwen2.5-1.5B-Instruct",
+    "--port",
+    "8000",
+    "--dtype",
+    "half",
+    "--max-num-batched-tokens",
+    "4096"
+  ],
+  "gpu": "Tesla T4",
+  "visible_count": 1,
+  "dtype": "torch.float16",
+  "max_model_len": 32768,
+  "max_num_batched_tokens": 4096,
+  "max_num_seqs": 256,
+  "policy": "fcfs",
+  "chunked_prefill": true,
+  "prefix_caching": true,
+  "tp": 1,
+  "dp": 1
+}

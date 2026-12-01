@@ -1,0 +1,8 @@
+W1201 19:44:53.950000 91 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1201 19:44:53.951000 91 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1201 19:44:53.951000 91 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+(MainProcess pid=91) INFO 12-01 19:45:22 [model.py:761] Resolved architecture: Qwen2ForCausalLM
+(MainProcess pid=91) WARNING 12-01 19:45:22 [model.py:2560] Casting torch.bfloat16 to torch.float16.
+(MainProcess pid=91) INFO 12-01 19:45:22 [model.py:2214] Using max model len 32768
+(MainProcess pid=91) INFO 12-01 19:45:24 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])

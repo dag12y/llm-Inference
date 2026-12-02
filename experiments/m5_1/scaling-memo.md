@@ -1,0 +1,6 @@
+# M5.1 Scaling memo
+
+1. **M5 evidence baseline**: E0 (AWQ TP2, budget 2048) screened at `711.1 tok/s` (`p99 TTFT 1.351s`, `dev 22/50`) but was excluded from validation by `row["id"] != "E0"`. E2 (AWQ TP2, budget 1024) screened at `700.6 tok/s`, validated at `681.9 ± 1.48 tok/s` across 3 runs, and scored `679.5 tok/s` (`p99 TTFT 1.389s`, `dev 22/50`) officially.
+2. **Why M5 replicas failed**: `E1`, `E4`, and `E5` initialized both GPU engines (`MarlinLinearKernel` + `TRITON_ATTN`) in ~262–266s each, then failed immediately on router launch (`Could not import module "m5_router"`) because `uvicorn` ran without `--app-dir`, `cwd`, or `PYTHONPATH` pointing to `/tmp/m5-runtime-*`.
+3. **Why independent AWQ replicas matter**: `E0` runs `PYNCCL` AllReduce over PCIe Host Bridge (`PHB`, P2P disabled) 56 times per decode step. Splitting into two independent AWQ replicas eliminates all TP collectives and halves the 32-request opening burst per GPU.
+4. **Why M5.1 keeps `R0` eligible**: If smaller per-GPU decode batches (16 vs 32) offset collective savings, `R0` (or `R4` with dense CUDA graph buckets / `R5` with 256-token prefill cap) remains eligible for 3-run validation and official export when beating `679.5 tok/s`.

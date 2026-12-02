@@ -1,0 +1,14 @@
+{
+  "requests": 300,
+  "concurrency": 32,
+  "wall_s": 34.0,
+  "output_tok_s": 668.1,
+  "req_s": 8.836,
+  "ttft_p50_s": 0.2,
+  "ttft_p99_s": 1.457,
+  "tpot_p50_ms": 42.2,
+  "e2e_p50_s": 2.3,
+  "e2e_p99_s": 17.28,
+  "peak_vram_mib": 26278,
+  "output_tokens": 22683
+}

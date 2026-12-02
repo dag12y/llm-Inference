@@ -1,0 +1,51 @@
+{
+  "runtime_minutes": 180,
+  "attempt_seconds": 600,
+  "reserved_seconds_for_final_stages": 3000,
+  "speculation_enabled": true,
+  "warmup": {
+    "positions": [
+      0,
+      1
+    ],
+    "concurrency": 1
+  },
+  "validation_repeats": 3,
+  "requests": 300,
+  "concurrency": 32,
+  "dev_questions": 50,
+  "gpus": "index, name, memory.total [MiB], driver_version\n0, Tesla T4, 15360 MiB, 580.178.04\n1, Tesla T4, 15360 MiB, 580.178.04\n",
+  "versions": {
+    "vllm": "0.34.0",
+    "torch": "2.14.0",
+    "transformers": "5.20.2",
+    "httpx": "0.28.1",
+    "uvicorn": "0.54.0"
+  },
+  "data_sha256": {
+    "workload.jsonl": "38a1539db26cdbb96ce969e6c7966b4baf3136ac94f1267eb7f96ebdd66ac0e9",
+    "dev.csv": "baea2677a341853cd7bcc9cfa5f5d2c546b37ec2b2e1a527751b862b8ec637a5"
+  },
+  "bench_sha256": "5facd15a8e6f616bb50fc820c75600488b84c990ab868b1581df806b185f0aca",
+  "router_sha256": "ddb3e91e43c73aa003dc51e3d669ee0a554509e68228dc3015d3869154bbd52a",
+  "historical_m3": [
+    {
+      "trial": 1,
+      "output_tok_s": 373.16711574969645,
+      "ttft_p99_s": 2.1923701111899616,
+      "opening_32_ttft_p99_s": 2.1928062646600326
+    },
+    {
+      "trial": 2,
+      "output_tok_s": 353.07882829785814,
+      "ttft_p99_s": 1.9029493885498825,
+      "opening_32_ttft_p99_s": 2.3672993223801813
+    },
+    {
+      "trial": 3,
+      "output_tok_s": 353.67690827432546,
+      "ttft_p99_s": 2.165553805319755,
+      "opening_32_ttft_p99_s": 2.3892411744501305
+    }
+  ]
+}

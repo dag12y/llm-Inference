@@ -1,0 +1,45 @@
+{
+  "id": "sweep-awq-c1",
+  "phase": "sweep",
+  "control": null,
+  "prediction": "Measure the throughput and TTFT trade-off at concurrency 1.",
+  "config": {
+    "architecture": "tp2",
+    "tokens": 2048,
+    "prefix": true,
+    "awq": true,
+    "ngram": false,
+    "prefill_cap": 0
+  },
+  "concurrency": 1,
+  "processes": [
+    [
+      "tp2",
+      [
+        "vllm",
+        "serve",
+        "Qwen/Qwen2.5-1.5B-Instruct-AWQ",
+        "--host",
+        "127.0.0.1",
+        "--dtype",
+        "half",
+        "--revision",
+        "a298116d06e0f244ab0e6cbd41cd533a642c9e71",
+        "--max-num-batched-tokens",
+        "2048",
+        "--enable-chunked-prefill",
+        "--enable-prefix-caching",
+        "--quantization",
+        "awq",
+        "--served-model-name",
+        "Qwen/Qwen2.5-1.5B-Instruct",
+        "--port",
+        "8000",
+        "--tensor-parallel-size",
+        "2"
+      ],
+      "0,1",
+      "http://127.0.0.1:8000"
+    ]
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "budget-1024",
+  "phase": "screen",
+  "control": "tp2-2048",
+  "prediction": "Smaller prefill steps may shorten first-wave stalls, with more scheduler iterations.",
+  "config": {
+    "architecture": "tp2",
+    "tokens": 1024,
+    "prefix": true,
+    "awq": false,
+    "ngram": false,
+    "prefill_cap": 0
+  },
+  "concurrency": 32,
+  "processes": [
+    [
+      "tp2",
+      [
+        "vllm",
+        "serve",
+        "Qwen/Qwen2.5-1.5B-Instruct",
+        "--host",
+        "127.0.0.1",
+        "--dtype",
+        "half",
+        "--revision",
+        "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "--max-num-batched-tokens",
+        "1024",
+        "--enable-chunked-prefill",
+        "--enable-prefix-caching",
+        "--port",
+        "8000",
+        "--tensor-parallel-size",
+        "2"
+      ],
+      "0,1",
+      "http://127.0.0.1:8000"
+    ]
+  ]
+}

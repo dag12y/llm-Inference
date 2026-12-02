@@ -1,0 +1,79 @@
+{
+  "id": "replicas-2048",
+  "phase": "screen",
+  "control": null,
+  "prediction": "Split the first wave across two GPUs to lower TTFT and improve aggregate decode throughput.",
+  "config": {
+    "architecture": "replicas",
+    "tokens": 2048,
+    "prefix": true,
+    "awq": false,
+    "ngram": false,
+    "prefill_cap": 0
+  },
+  "concurrency": 32,
+  "processes": [
+    [
+      "gpu0",
+      [
+        "vllm",
+        "serve",
+        "Qwen/Qwen2.5-1.5B-Instruct",
+        "--host",
+        "127.0.0.1",
+        "--dtype",
+        "half",
+        "--revision",
+        "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "--max-num-batched-tokens",
+        "2048",
+        "--enable-chunked-prefill",
+        "--enable-prefix-caching",
+        "--port",
+        "8001"
+      ],
+      "0",
+      "http://127.0.0.1:8001"
+    ],
+    [
+      "gpu1",
+      [
+        "vllm",
+        "serve",
+        "Qwen/Qwen2.5-1.5B-Instruct",
+        "--host",
+        "127.0.0.1",
+        "--dtype",
+        "half",
+        "--revision",
+        "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+        "--max-num-batched-tokens",
+        "2048",
+        "--enable-chunked-prefill",
+        "--enable-prefix-caching",
+        "--port",
+        "8002"
+      ],
+      "1",
+      "http://127.0.0.1:8002"
+    ],
+    [
+      "router",
+      [
+        "/usr/bin/python3",
+        "-m",
+        "uvicorn",
+        "router:app",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000",
+        "--no-access-log",
+        "--timeout-graceful-shutdown",
+        "5"
+      ],
+      "",
+      "http://127.0.0.1:8000"
+    ]
+  ]
+}

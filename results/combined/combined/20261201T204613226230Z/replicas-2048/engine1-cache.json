@@ -1,0 +1,23 @@
+{
+  "before": {
+    "vllm:kv_cache_usage_perc": 0.0,
+    "vllm:prefix_cache_queries_total": 1460.0,
+    "vllm:prefix_cache_hits_total": 0.0,
+    "vllm:num_preemptions_total": 0.0,
+    "vllm:generation_tokens_total": 48.0
+  },
+  "after": {
+    "vllm:kv_cache_usage_perc": 0.0,
+    "vllm:prefix_cache_queries_total": 228136.0,
+    "vllm:prefix_cache_hits_total": 211264.0,
+    "vllm:num_preemptions_total": 0.0,
+    "vllm:generation_tokens_total": 13271.0
+  },
+  "deltas": {
+    "vllm:prefix_cache_hits_total": 211264.0,
+    "vllm:prefix_cache_queries_total": 226676.0,
+    "vllm:generation_tokens_total": 13223.0,
+    "vllm:num_preemptions_total": 0.0
+  },
+  "prefix_hit_fraction": 0.9320086819954473
+}

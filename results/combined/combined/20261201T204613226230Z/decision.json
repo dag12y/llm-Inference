@@ -1,0 +1,23 @@
+{
+  "selection": {
+    "screen": "awq",
+    "config": {
+      "architecture": "tp2",
+      "tokens": 2048,
+      "prefix": true,
+      "awq": true,
+      "ngram": false,
+      "prefill_cap": 0
+    },
+    "fresh_validation_passes": [
+      "validate-awq-1",
+      "validate-awq-2",
+      "validate-awq-3"
+    ],
+    "three_fresh_passes": true,
+    "official_run": "official-awq"
+  },
+  "valid_export": true,
+  "reason": null,
+  "official_meets_600_target": true
+}

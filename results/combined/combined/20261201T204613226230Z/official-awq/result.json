@@ -1,0 +1,31 @@
+{
+  "id": "official-awq",
+  "phase": "submission",
+  "control": "awq",
+  "prediction": "Re-measure with the official harness, then generate all 200 test answers.",
+  "config": {
+    "architecture": "tp2",
+    "tokens": 2048,
+    "prefix": true,
+    "awq": true,
+    "ngram": false,
+    "prefill_cap": 0
+  },
+  "concurrency": 32,
+  "requests": 300,
+  "wall_s": 34.0,
+  "output_tok_s": 668.1,
+  "req_s": 8.836,
+  "ttft_p50_s": 0.2,
+  "ttft_p99_s": 1.457,
+  "tpot_p50_ms": 42.2,
+  "e2e_p50_s": 2.3,
+  "e2e_p99_s": 17.28,
+  "peak_vram_mib": 26278,
+  "output_tokens": 22683,
+  "valid_export": true,
+  "status": "complete",
+  "notes": "Full p99 fell (-0.006 s); throughput delta -2.1 tok/s.",
+  "delta_output_tok_s": -2.0748044838111355,
+  "delta_ttft_p99_s": -0.00559533797001488
+}
